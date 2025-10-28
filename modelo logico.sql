@@ -24,8 +24,7 @@ CREATE TABLE `clientes`(
     `nombre` VARCHAR(255) NOT NULL,
     `gmail` VARCHAR(255) NOT NULL,
     `numero_celular` INT NOT NULL,
-    `direccion` VARCHAR(255) NOT NULL,
-    `new_column` BIGINT NOT NULL
+    `direccion` VARCHAR(255) NOT NULL
 );
 CREATE TABLE `pedidos`(
     `id_pedido` INT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,
